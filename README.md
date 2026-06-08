@@ -29,7 +29,7 @@ Workstation web para crear musica mediante codigo usando PulseScript, Tone.js y 
 Laboratorio virtual de Fisica I con simuladores, graficas interactivas, calculadoras y tutor IA contextual.
 
 - Demo: [phylab-fisica-i.vercel.app](https://phylab-fisica-i.vercel.app/)
-- Estado: repositorio privado pendiente de aprobacion del equipo
+- Repo: [Ciclatos/phylab-fisica-i](https://github.com/Ciclatos/phylab-fisica-i)
 - Stack: JavaScript, Vite, Three.js, Chart.js, Node.js, Express, Groq
 
 ### MedSync
